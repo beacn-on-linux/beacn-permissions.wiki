@@ -1,4 +1,4 @@
-Out-of-the-box support for Beacn devices was released as part of `systemd` version 257.7. If you've reached this page, your distribution isn't providing that package yet so you'll need to perform some manual steps. Follow the instructions below for your distribution then restart the Beacn Utility. If you need any help, feel free to reach out to us on [Discord](https://discord.gg/PdsscuEhMh).
+Out-of-the-box support for Beacn devices was released in July 2025. If you've reached this page, your distribution isn't providing the needed package yet so you'll need to perform some manual steps. Follow the instructions below for your distribution then restart the Beacn Utility. If you need any help, feel free to reach out to us on [Discord](https://discord.gg/PdsscuEhMh).
 
 ## Debian based systems (Ubuntu, Mint, Pop!_OS, elementary, etc)
 * Download the [`.deb`](https://github.com/beacn-on-linux/beacn-permissions/releases/download/v0.0.1/beacn-permissions_0.0.1_all.deb) file
