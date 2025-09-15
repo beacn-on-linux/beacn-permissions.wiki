@@ -21,7 +21,7 @@ Out-of-the-box support for Beacn devices was released in July 2025. If you've re
 * Reboot your PC
 
 ## Arch based systems
-Arch already has `systemd` 257.7 available in its repositories, so ensure that's installed and up-to-date. If you're running an Arch based distribution that's running behind, please follow the 'Manual Installation' instructions below.
+Arch already has `systemd` 257.7 available in its repositories, so ensure that's installed and up-to-date. If you're running an Arch based derivative that's running behind, please follow the 'Manual Installation' instructions below.
 
 ## Manual Installation
 * Download the [`50-beacn.rules`](https://github.com/beacn-on-linux/beacn-permissions/blob/main/src/50-beacn.rules) file
